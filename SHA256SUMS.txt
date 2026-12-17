@@ -1,0 +1,9 @@
+1d1da1b2baa41cde72d63f7a45bb352251e8be6c24cb5291d813dfd4180f6086  buket-backup-1-kod-i-dokumenty.zip
+a93d1718f24c9eadca69de9a129d1a8d6050a086d37d84632bf34ecf9dad0535  buket-backup-2-audity-i-skriny.zip
+bc40e4b38d310c0d46eb29b25a50b00f8178635c69a2be45bed7b5a63b05b61b  buket-backup-1-kod-i-dokumenty.zip.part00
+d2b0431c4ee6a6f990f4b073f97426f8609eb4b7db8ce15a006b2c489a5e4b16  buket-backup-1-kod-i-dokumenty.zip.part01
+f9eaf9487e7b82fc63d4c51a226b37c278b501791b2bbc9001cca86447eea8f9  buket-backup-1-kod-i-dokumenty.zip.part02
+1be88837c96e4e4263d114a112f0864b6865fb3d468ed8cdbfb8084dfdc43b9e  buket-backup-1-kod-i-dokumenty.zip.part03
+888b87e0d2b02b0d9b4261fff8709b9d15dd081a7b47c464b3db499db5cf37f7  buket-backup-2-audity-i-skriny.zip.part00
+f681e5985d49dd4111cd0d9a67acf3fb09647f7fb137fa22d1784ee09bb47957  buket-backup-2-audity-i-skriny.zip.part01
+a2bff4fda94a7931258a9dff076e73eb39d453adf8b64fd055f554ae2899626c  buket-backup-2-audity-i-skriny.zip.part02

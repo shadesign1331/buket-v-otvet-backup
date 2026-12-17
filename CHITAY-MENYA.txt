@@ -1,0 +1,16 @@
+БЭКАП ПРОЕКТА «Букет в ответ» — buketvotvet.ru
+=============================================
+Файлы *.part00, *.part01 ... — это КУСКИ больших архивов (по 24 МБ).
+Собрать обратно (Linux/Mac):
+  cat buket-backup-1-kod-i-dokumenty.zip.part* > buket-backup-1-kod-i-dokumenty.zip
+  cat buket-backup-2-audity-i-skriny.zip.part* > buket-backup-2-audity-i-skriny.zip
+Windows (PowerShell):
+  cmd /c copy /b buket-backup-1-kod-i-dokumenty.zip.part* buket-backup-1-kod-i-dokumenty.zip
+
+1) buket-backup-1-kod-i-dokumenty.zip — документы (docs/), исходники сайта (src/),
+   фото товаров (photo/, public/), скрипты (server-scripts/, scripts/, tools/).
+2) buket-backup-2-audity-i-skriny.zip — аудиты flor2u и сайта (audit/), кропы (cuts/),
+   присланные картинки (uploads/).
+
+Сборка сайта: shop/server/build-site-zip.sh → site.zip → репозиторий shadesign1331/deploy
+Полные инструкции: docs/handover/ (00…06) + PDF «paket-dokumentov-buket-v-otvet.pdf»
